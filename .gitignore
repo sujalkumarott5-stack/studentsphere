@@ -1,0 +1,8 @@
+# .gitignore
+server.exe
+student.exe
+src/*.exe
+*.tmp
+*.log
+.vs/
+.vscode/
